@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <title>Homework Page</title>
+    <script>
+      var invalid_range = true;
+      var invalid_type = true;
+      while (invalid_type == true) {
+        var ask_temp = prompt("Please enter the temperature unit you want to use: \n F = Fahrenheit \t and C = Celsius");
+
+        if ( ask_temp == "C" ) {
+
+          while (invalid_range==true) {
+
+            var cels = prompt("Please enter the temperature of the Porridge Bowl between 0 and 100 degrees in Celsius");
+            cels = parseFloat(cels);
+            fahr = cels*(9/5) + 32;
+            if ( isNaN(cels) || cels < 0 || 100 < cels ) {
+               invalid_range = true;
+              }
+            else {
+              invalid_range = false;
+              invalid_type = false;
+              }
+            }
+
+          }
+
+        if ( ask_temp == "F") {
+
+          while (invalid_range==true) {
+
+            var input = prompt("Please enter the temperature of the Porridge Bowl begtween 32 and 212 degrees in Fahrenheit");
+            fahr = input;
+            input = parseFloat(input)*(9/5) + 32;
+            parseFloat(fahr);
+            cels = (fahr - 32) / (9/5);
+
+            if ( isNaN(cels) || cels < 0 || 100 < cels ) {
+               invalid_range = true;
+            }
+            else {
+              invalid_range = false;
+              invalid_type = false;
+            }
+         }
+
+        }
+
+      }
+    </script>
+  </head>
+
+  <body>
+    <script>
+    if ( cels < 15) {
+      var img = new Image();
+      var div = document.getElementById('x');
+      img.onload = function(){
+        div.innerHTML += '<img src ="'+img.src+'"/>';
+      }
+      img.src = "mama_bear.png";
+      document.write("You entered: " + cels + " degrees Celsius. <br> This is: " + fahr + " degrees Fahrenheit. <br> You are too cold! Mama Bear : | ");
+    }
+    if ( (cels >= 15) & (cels <= 30) ){
+      var img = new Image();
+      var div = document.getElementById('x');
+      img.onload = function(){
+        div.innerHTML += '<img src ="'+img.src+'"/>';
+      };
+      img.src = "baby_bear.jpeg";
+      document.write("You entered: " + cels + " degrees Celsius. <br> This is: " + fahr + " degrees Fahrenheit. <br> Yaay! Baby Bear : ) ");
+    };
+    if (cels > 30){
+      var img = new Image();
+      var div = document.getElementById('x');
+      img.onload = function(){
+        div.innerHTML += '<img src ="'+img.src+'"/>';
+      };
+      img.src = "papa_bear.jpg";
+      document.write("You entered: " + cels + " degrees Celsius. <br> This is: " + fahr + " degrees Fahrenheit. <br> Ouch!! Too hot! Papa Bear : (( ");
+    }
+    </script>
+    <div id='x'></div><br><br><br><br>
+    <a class="body" href="default.html"><img src="../Imgs/jpfc_icon_op.png" width="100" height="100" alt="Home Page" title="Return to Homework Page"></a><br>
+  </body>
+  </html>

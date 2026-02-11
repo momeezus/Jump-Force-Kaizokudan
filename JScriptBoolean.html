@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <title>Homework Page</title>
+    <script>
+
+        var cels = prompt("Please enter temperature of Porridge Bowl in Celsius");
+        cels = parseFloat(cels);
+        fahr = (cels)*(9/5) + 32;
+
+   </script>
+  </head>
+  <body>
+    <script>
+    if ( cels < 15) {
+      var img = new Image();
+      var div = document.getElementById('x');
+      img.onload = function(){
+        div.innerHTML += '<img src ="'+img.src+'"/>';
+      }
+      img.src = "../Imgs/mama_bear.png";
+      document.write("You entered: " + cels + " degrees Celsius. <br> This is: " + fahr + " degrees Fahrenheit. <br> You are too cold! Mama Bear : | ");
+    }
+    if ( (cels >= 15) & (cels <= 30) ){
+      var img = new Image();
+      var div = document.getElementById('x');
+      img.onload = function(){
+        div.innerHTML += '<img src ="'+img.src+'"/>';
+      };
+      img.src = "../Imgs/baby_bear.jpeg";
+      document.write("You entered: " + cels + " degrees Celsius. <br> This is: " + fahr + " degrees Fahrenheit. <br> Yaay! Baby Bear : ) ");
+    };
+    if (cels > 30){
+      var img = new Image();
+      var div = document.getElementById('x');
+      img.onload = function(){
+        div.innerHTML += '<img src ="'+img.src+'"/>';
+      };
+      img.src = "../Imgs/papa_bear.jpg";
+      document.write("You entered: " + cels + " degrees Celsius. <br> This is: " + fahr + " degrees Fahrenheit. <br> Ouch!! Too hot! Papa Bear : (( ");
+    }
+    </script>
+    <div id='x'></div><br><br><br><br>
+    <a class="body" href="default.html"><img src="../Imgs/jpfc_icon_op.png" width="100" height="100" alt="Home Page" title="Return to Homework Page"></a><br>
+  </body>
+  </html>

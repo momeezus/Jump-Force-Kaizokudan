@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <title>Homework Page</title>
+    <script>
+      var cels = prompt("Please enter the temperature you would like to be converted to Fahrenheit (enter in Celcius)");
+      cels = parseFloat(cels);
+      var fahr = cels * (9/5) + 32;
+      var temp_diff = fahr - 32;
+    </script>
+  </head>
+  <body>
+    <script>
+      document.write("You would like to convert " + cels + " degrees Celcius to Fahrenheit: <br> Operating... <br> "
+        + cels + " degrees Celcius is " + fahr + " degrees Fahrenheit <br> ")
+      document.write("The temperature you entered is " + temp_diff + " degrees Celcius from freezing point.")
+    </script><br><br><br><br>
+    <a class="body" href="default.html"><img src="../Imgs/jpfc_icon_op.png" width="100" height="100" alt="Home Page" title="Return to Homework Page"></a><br>
+  </body>
+</html>
